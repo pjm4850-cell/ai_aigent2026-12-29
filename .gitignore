@@ -13,7 +13,6 @@ node_modules/
 ai_agent/workspace/01_Daily_Briefing/skill/processed_mails.json
 
 # 업무 폴더: 내용물은 제외하고 폴더만 유지 (.gitkeep)
-ai_agent/workspace/02_Image/*
 ai_agent/workspace/03_Reports/*
 ai_agent/workspace/05_Accounting/*
 ai_agent/workspace/06_Kakao/*
