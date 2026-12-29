@@ -1,0 +1,26 @@
+# 개인 PC 전용 설정
+.claude/settings.local.json
+
+# 환경변수 및 인증정보 (config 폴더 전체 제외)
+ai_agent/config/
+*.env
+.env.*
+
+# 패키지
+node_modules/
+
+# 메일 처리 기록 (Message-ID 목록)
+ai_agent/workspace/01_Daily_Briefing/skill/processed_mails.json
+
+# 업무 폴더: 내용물은 제외하고 폴더만 유지 (.gitkeep)
+ai_agent/workspace/02_Image/*
+ai_agent/workspace/03_Reports/*
+ai_agent/workspace/05_Accounting/*
+ai_agent/workspace/06_Kakao/*
+!ai_agent/workspace/*/.gitkeep
+!ai_agent/workspace/03_Reports/*_메일작성양식_백업.md
+
+# 로그·OS 파일
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,10 @@
+{
+  "name": "email-summary-daily",
+  "private": true,
+  "description": "email/summary/daily: 메일 수집 및 노션 적재 스크립트",
+  "dependencies": {
+    "imapflow": "^2.15.1",
+    "mailparser": "^3.15.6",
+    "nodemailer": "^10.6.10"
+  }
+}

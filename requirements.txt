@@ -1,0 +1,10 @@
+# -*- coding: utf-8 -*-
+# Python 패키지 목록 (pip install -r requirements.txt)
+#
+# 현재 이 프로젝트에는 Python 코드가 없어 필요한 Python 패키지가 없습니다.
+# Python 스크립트를 추가하면 아래에 한 줄에 하나씩 적습니다. (형식: 패키지명==버전)
+#
+# 실제 사용 중인 패키지는 Node.js용이며 각 폴더의 package.json에서 관리합니다.
+# 설치 방법 (ai_web 폴더에서 실행):
+#   npm ci --prefix ai_agent/workspace/01_Daily_Briefing/skill/scripts
+#   npm ci --prefix lecture1/_template_settings
